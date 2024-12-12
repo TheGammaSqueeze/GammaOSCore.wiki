@@ -68,6 +68,7 @@ If you want to restore the original SPI NOR firmware, follow these steps:
      - **Name**: Leave blank.
      - **File Path**: Select the `spi_recovery.bin` file from the `Restore` folder.
    - Ensure that **Write by Address** is selected.
+![SPINOR FLASH](https://github.com/user-attachments/assets/646472f9-efa7-4530-af80-d11a5ee642f3)
 
 7. **Run the Restore Process**
    - Click the **Run** button to begin restoring the original SPI NOR firmware.
