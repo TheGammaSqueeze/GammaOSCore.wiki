@@ -63,7 +63,7 @@ If you want to restore the original SPI NOR firmware, follow these steps:
 6. **Add the SPI NOR Item**
    - Right-click on a blank area in the RKDevTool window and select **Add Item**.
    - Configure the item as follows:
-     - **Storage**: Select `SPI NOR`.
+     - **Storage**: Select `SPINOR`.
      - **Address**: Set to `0x00000000`.
      - **Name**: Leave blank.
      - **File Path**: Select the `spi_recovery.bin` file from the `Restore` folder.
