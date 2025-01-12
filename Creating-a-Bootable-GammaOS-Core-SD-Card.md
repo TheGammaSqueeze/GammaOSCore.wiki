@@ -13,7 +13,7 @@ Using low-quality cards may result in poor performance or boot failures.
 ## Instructions (Windows Only)
 
 ### **Important Notes**
-- **Do NOT use DD, Win32DiskImager, or balenaEtcher**. These like these will not work. Only use the supplied SDDiskTool.
+- **Do NOT use DD, Win32DiskImager, or balenaEtcher** etc. Tools like these will not work. Only use the supplied SDDiskTool.
 - Ensure you have **7-Zip** installed to extract files.
 
 ### Steps
