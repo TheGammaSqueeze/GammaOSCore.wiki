@@ -5,10 +5,12 @@ A **32GB A2 spec microSD card** is required, with performance equivalent to:
 - [Samsung Pro Plus](https://www.samsung.com/uk/memory-storage/memory-card/memory-card-pro-plus-microsd-card-128gb-mb-md128sa-eu/)
 - [SanDisk Extreme Gaming](https://shop.sandisk.com/en-gb/products/memory-cards/microsd-cards/sandisk-extreme-uhs-i-for-mobile-gaming-microsd?sku=SDSQXAH-064G-GN6GN)
 
+### **DO NOT USE AMAZON BASICS OR CHEAP BRANDS. These are unreliable. **
+
 Using low-quality cards may result in poor performance or boot failures.
 ![image](https://github.com/user-attachments/assets/4be88f0d-71b4-4d09-a916-27866b364135)
 
----
+----------------------------
 
 ## Instructions (Windows Only)
 
