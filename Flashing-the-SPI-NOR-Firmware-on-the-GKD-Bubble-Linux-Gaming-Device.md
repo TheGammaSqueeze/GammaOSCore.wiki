@@ -2,6 +2,8 @@
 
 This guide explains how to flash a `.img` file to the onboard SPI NOR of the GKD Bubble Linux gaming device using tools like Rufus or balenaEtcher. The SPI NOR that ships with the device contains a custom u-boot implementation, which prevents custom operating systems from loading from an SD card. Flashing the SPI NOR firmware allows you to bypass this limitation.
 
+Download: https://github.com/TheGammaSqueeze/GammaOSCore/releases/download/beta3/GKD_BUBBLE_SPI_NOR_FLASH.zip
+
 ## Contents of the GKD_BUBBLE_SPI_NOR_FLASH.zip File
 
 The `GKD_BUBBLE_SPI_NOR_FLASH.zip` file contains two folders:
