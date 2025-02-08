@@ -4,6 +4,7 @@ This page describes an alternative way to flash **GammaOS Core** using the Rockc
 - Experiencing boot loops.
 - Finding that SDDiskTool does not recognize their SD card.
 - Having other difficulties during the standard flashing process.
+- Or want to flash GammaOS to their EMMC instead of a SD card (supported devices only)
 
 ## Overview
 
@@ -70,7 +71,7 @@ This method can also apply to other Rockchip devices (RK3566 or similar) if you 
    - **Storage**: (leave blank)
    - **Address**: `0x00000000`
    - **Name**: `Loader`
-   - **Path**: Browse to `RK356x_SPL_loader_*.bin` (the exact filename may vary, e.g. `RK356x_SPL_loader_v1.01.bin`).
+   - **Path**: Browse to `RK356x_SPL_loader_*.bin` (the exact filename may vary, e.g. `RK356x_SPL_loader_v1.01.bin`). **If using GameMT E5 Plus, use MiniLoaderAll.bin instead!**
 3. Check **Write by Address** and click **Run**.  
    - You should see messages like “Download Firmware Success” or similar in the log panel on the right.
 ![image](https://github.com/user-attachments/assets/0461c582-fff3-4e10-81b5-8b0eb8adddab)
@@ -80,14 +81,14 @@ This method can also apply to other Rockchip devices (RK3566 or similar) if you 
 
 - In the top menu, click **Advanced Function** → **Go Maskrom**.  
 - Watch the log panel for “Prepare IDB Success” or “Maskrom Success.”  
-- Return to **Advanced Function** and click **Switch Storage** → choose `SD` (if you intend to flash your SD card rather than internal eMMC).
+- Return to **Advanced Function** and click **Switch Storage** → choose `SD` (if you intend to flash your SD card rather than internal eMMC), otherwise choose EMMC.
 ![image](https://github.com/user-attachments/assets/63e0595d-e109-4e29-936c-1c2cf6a28c20)
 
 
 ### 5. Flash the GammaOS Firmware
 
 1. Navigate to the **Upgrade Firmware** tab.
-2. Click the **Firmware** button and select your GammaOS `.img` file (e.g. `GammaOS_Core_Beta2.5.img`).  
+2. Click the **Firmware** button and select your GammaOS `.img` file (e.g. `GammaOS_Core_Beta3.img`).  
 3. Wait for the tool to read in the firmware details (Fw Ver, Loader Ver, Chip Info, etc.).
 4. Click **Upgrade**.
 5. Let the process run. You should see messages such as “Download Firmware Start,” “(100%)…,” and finally “Download Firmware Success.”
@@ -113,10 +114,3 @@ This method can also apply to other Rockchip devices (RK3566 or similar) if you 
 - **Driver/Connection Issues**  
   - Try a different USB cable or port.  
   - Ensure the RockUSB driver is properly installed with no exclamation marks in **Device Manager**.
-
----
-
-## Additional Notes
-
-- Devices without internal eMMC boot directly from SD, so you only need to keep the newly flashed SD inserted.
-- If your device **does** have internal eMMC, you may want to wipe or re-partition it, depending on your usage scenario.
