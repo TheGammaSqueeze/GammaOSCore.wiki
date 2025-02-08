@@ -74,12 +74,12 @@ This method can also apply to other Rockchip devices (RK3566 or similar) if you 
 ![image](https://github.com/user-attachments/assets/0461c582-fff3-4e10-81b5-8b0eb8adddab)
 
 
-### 4. Switch to Maskrom Mode
+### 4. Switch to Maskrom Mode and chose Storage Type
 
 - In the top menu, click **Advanced Function** → **Go Maskrom**.  
 - Watch the log panel for “Prepare IDB Success” or “Maskrom Success.”  
-- Return to **Advanced Function** and click **Switch Storage** → choose `SD` (if you intend to flash your SD card rather than internal eMMC), otherwise choose EMMC.
-- Now go back to the Download Image tab and click Run again.
+- Now go back to the **Download Image** tab and click Run again like in Step 3.
+- Return to **Advanced Function** and click **Switch Storage** → choose `SD` (if you intend to flash your SD card rather than internal eMMC), otherwise choose `EMMC` for internal storage.
 ![image](https://github.com/user-attachments/assets/63e0595d-e109-4e29-936c-1c2cf6a28c20)
 
 
