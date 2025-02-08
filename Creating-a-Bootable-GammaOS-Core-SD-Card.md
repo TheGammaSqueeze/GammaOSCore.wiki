@@ -1,5 +1,8 @@
 # GammaOS Core: Creating a Bootable SD Card
 
+- IF USING MIYOO FLIP, FOLLOW THIS FIRST: https://github.com/TheGammaSqueeze/GammaOSCore/wiki/Miyoo-Flip-Install
+- IF USING GKD BUBBLE, FOLLOW THIS FIRST: https://github.com/TheGammaSqueeze/GammaOSCore/wiki/Flashing-the-SPI-NOR-Firmware-on-the-GKD-Bubble-Linux-Gaming-Device
+
 ## **Recommended SD Card**
 A **32GB A2 spec microSD card** is required, with performance equivalent to:
 - [Samsung Pro Plus](https://www.samsung.com/uk/memory-storage/memory-card/memory-card-pro-plus-microsd-card-128gb-mb-md128sa-eu/)
