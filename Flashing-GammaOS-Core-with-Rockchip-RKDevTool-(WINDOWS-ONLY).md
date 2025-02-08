@@ -71,7 +71,6 @@ This method can also apply to other Rockchip devices (RK3566 or similar) if you 
    - **Name**: `Loader`
    - **Path**: Browse to `RK356x_SPL_loader_*.bin` (the exact filename may vary, e.g. `RK356x_SPL_loader_v1.01.bin`). **If using GameMT E5 Plus, use MiniLoaderAll.bin instead!**
 3. Check **Write by Address** and click **Run**.  
-   - You should see messages like “Download Firmware Success” or similar in the log panel on the right.
 ![image](https://github.com/user-attachments/assets/0461c582-fff3-4e10-81b5-8b0eb8adddab)
 
 
