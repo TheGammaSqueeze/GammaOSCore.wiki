@@ -7,7 +7,8 @@ This page describes an alternative way to flash **GammaOS Core** using the Rockc
 ## Overview
 
 The video tutorial demonstrates how to flash a Rockchip-based device (such as a *Miyoo Flip*) with GammaOS Core. 
-- https://www.youtube.com/watch?v=_-6ZYrNGTRs
+- SD CARD: https://www.youtube.com/watch?v=_-6ZYrNGTRs
+- EMMC: https://youtu.be/L--gXeHTA6I?si=GmZ8-kMSOc-tb4ZT
 
 This method can also apply to other Rockchip devices (RK3566 or similar) if you can get them into loader/maskrom mode.
 
@@ -69,7 +70,7 @@ This method can also apply to other Rockchip devices (RK3566 or similar) if you 
    - **Storage**: (leave blank)
    - **Address**: `0x00000000`
    - **Name**: `Loader`
-   - **Path**: Browse to `RK356x_SPL_loader_*.bin` (the exact filename may vary, e.g. `RK356x_SPL_loader_v1.01.bin`). **If using GameMT E5 Plus, use MiniLoaderAll.bin instead!**
+   - **Path**: Browse to `RK356x_SPL_loader_*.bin` (the exact filename may vary, e.g. `RK356x_SPL_loader_v1.01.bin`). **If using GameMT E5 Plus or having issues, use MiniLoaderAll.bin instead!**
 3. Check **Write by Address** and click **Run**.  
 ![image](https://github.com/user-attachments/assets/0461c582-fff3-4e10-81b5-8b0eb8adddab)
 
