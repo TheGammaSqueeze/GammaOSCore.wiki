@@ -1,5 +1,5 @@
 ## Install guide
-Miyoo Flip users will need to use the GammaLoaderMiyooFlip.zip package in this release to install the dual boot bootloader via the stock firmware:
+Miyoo Flip users will need to use the GammaLoaderMiyooFlip.zip package in the release page to install the dual boot bootloader via the stock firmware:
 - Extract the contents of the package to the root of a FAT32 formatted SD card, insert this into the left side SD card slot next to the volume buttons.
 - On your Miyoo Flip, go to Apps, then open the "Gamma Bootloader Installer" application.
 - The device will reboot a few times with progress displayed on screen. Once back into the Miyoo menu, you can now use the GammaOS SD card.
