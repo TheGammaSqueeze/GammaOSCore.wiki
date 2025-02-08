@@ -79,6 +79,7 @@ This method can also apply to other Rockchip devices (RK3566 or similar) if you 
 - In the top menu, click **Advanced Function** → **Go Maskrom**.  
 - Watch the log panel for “Prepare IDB Success” or “Maskrom Success.”  
 - Return to **Advanced Function** and click **Switch Storage** → choose `SD` (if you intend to flash your SD card rather than internal eMMC), otherwise choose EMMC.
+- Now go back to the Download Image tab and click Run again.
 ![image](https://github.com/user-attachments/assets/63e0595d-e109-4e29-936c-1c2cf6a28c20)
 
 
