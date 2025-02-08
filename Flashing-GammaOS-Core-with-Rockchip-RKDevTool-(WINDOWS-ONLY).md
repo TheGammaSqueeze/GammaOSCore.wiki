@@ -1,5 +1,3 @@
-# Flashing GammaOS Core with Rockchip RKDevTool
-
 This page describes an alternative way to flash **GammaOS Core** using the Rockchip **RKDevTool**, rather than using **SDDiskTool**. This approach can help users who are:
 - Experiencing boot loops.
 - Finding that SDDiskTool does not recognize their SD card.
