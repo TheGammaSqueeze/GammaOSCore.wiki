@@ -1,4 +1,4 @@
-# GammaOS Core: Creating a Bootable SD Card
+# For Rockchip devices only
 
 - IF USING MIYOO FLIP, FOLLOW THIS FIRST: https://github.com/TheGammaSqueeze/GammaOSCore/wiki/Miyoo-Flip-Install
 - IF USING GKD BUBBLE, FOLLOW THIS FIRST: https://github.com/TheGammaSqueeze/GammaOSCore/wiki/Flashing-the-SPI-NOR-Firmware-on-the-GKD-Bubble-Linux-Gaming-Device
