@@ -1,0 +1,1 @@
+Now moved to: https://github.com/TheGammaSqueeze/GammaOSCore/wiki/%5BROCKCHIP%5D-Creating-a-Bootable-GammaOS-Core-SD-Card
