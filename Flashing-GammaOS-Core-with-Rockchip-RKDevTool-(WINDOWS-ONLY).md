@@ -71,7 +71,7 @@ This method can also apply to other Rockchip devices (RK3566 or similar) if you 
    - **Address**: `0x00000000`
    - **Name**: `Loader`
    - **Path**: Browse to `RK356x_SPL_loader_*.bin` (the exact filename may vary, e.g. `RK356x_SPL_loader_v1.01.bin`). **If using GameMT E5 Plus or having issues, use MiniLoaderAll.bin instead!**
-3. Check **Write by Address** and click **Run**.  
+3. Check **Write by Address** and click **Run**.  (on certain devices without eMMC, you may see IDB load fail, you can ignore this and continue with the rest of the process)
 ![image](https://github.com/user-attachments/assets/0461c582-fff3-4e10-81b5-8b0eb8adddab)
 
 
