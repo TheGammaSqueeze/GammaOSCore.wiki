@@ -11,6 +11,7 @@ The video tutorial demonstrates how to flash a Rockchip-based device (such as a 
 - EMMC: https://youtu.be/L--gXeHTA6I?si=GmZ8-kMSOc-tb4ZT
 
 This method can also apply to other Rockchip devices (RK3566 or similar) if you can get them into loader/maskrom mode.
+(Some devices may show a IDB load fail error if they don't have an eMMC, this is normal and you can proceed as normal)
 
 ## Prerequisites
 
